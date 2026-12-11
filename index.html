@@ -65,7 +65,7 @@ nav button{border:2px solid var(--line)}
 @media(max-width:800px){.hero{grid-template-columns:minmax(0,1fr)}.stage{max-width:320px;margin-top:52px}.bub{top:-50px;left:50%;transform:translateX(-50%);white-space:nowrap;max-width:none;font-size:17px;border-radius:18px}.bub.pop{transform:translateX(-50%) scale(1.08)}}
 @media(max-width:520px){.now{grid-template-columns:minmax(0,1fr)}.now div{border-left:0;border-top:1px solid #1f5a3e}.tiles{grid-template-columns:minmax(0,1fr)}.tile{display:grid;grid-template-columns:42px minmax(0,1fr);column-gap:12px;align-items:center}.tile svg{grid-row:span 2;margin:0}}
 </style>
-<nav><b>Neel Mehta</b><div><a href="#play">The nets</a><a href="#work">Scorecard</a><a href="#contact">Pavilion</a><button id="snd" aria-pressed="true">Sound on</button></div></nav>
+<nav><b>Neel Mehta</b><div><a href="#play">The nets</a><a href="#work">Scorecard</a><a href="#contact">Contact</a><a href="Neel_Mehta_Resume.pdf">Resume</a><button id="snd" aria-pressed="true">Sound on</button></div></nav>
 <header class="band wrap hero" id="hi">
  <div class="stage" id="stage">
   <div class="sun"></div><div class="pitch"></div><div class="turf"></div>
@@ -212,21 +212,36 @@ nav button{border:2px solid var(--line)}
 
 <style>
 .ft{background:var(--deep);color:#e8f1ea;border-top:6px solid var(--wil)}
-.ft .wrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}
-.ft h2{font-size:clamp(34px,4.5vw,48px)}.ft p{margin:6px 0 0;color:#bcd3c2}
-.ft .l{display:flex;flex-wrap:wrap;gap:10px}.ft .pb{background:transparent;border-color:#e8f1ea;color:#e8f1ea}.ft .pb:hover{box-shadow:0 6px 0 #e8f1ea}.ft .pb.go{background:var(--red);border-color:var(--red)}
+.ft h2{font-size:clamp(36px,5vw,56px)}.ft .wrap>p{margin:8px 0 26px;color:#bcd3c2;max-width:60ch}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.cd{display:flex;flex-direction:column;gap:4px;padding:18px;border-radius:20px;background:#164a34;border:2px solid #24614a;color:#fff;text-decoration:none;transition:transform .22s cubic-bezier(.3,1.6,.5,1),background .2s,box-shadow .22s}
+.cd:hover{transform:translateY(-6px) rotate(-1deg);background:#1b5a3f;box-shadow:0 8px 0 var(--wil)}.cd:nth-child(even):hover{transform:translateY(-6px) rotate(1deg)}
+.cd svg{width:34px;height:34px;margin-bottom:8px;transition:transform .3s}.cd:hover svg{transform:scale(1.15) rotate(-6deg)}
+.cd b{font:700 26px "Barlow Condensed",sans-serif}.cd span{font-size:14px;color:#bcd3c2;overflow-wrap:anywhere}
+.cd.res{background:var(--red);border-color:var(--red)}.cd.res:hover{background:#d91a39}.cd.res span{color:#ffe1e6}
+.cpy{margin-top:8px;align-self:flex-start;min-height:36px;padding:0 14px;border-radius:99px;border:1.5px solid #8fb59a;background:transparent;color:#fff;font-size:14px}
+.cpy:hover{background:#24614a}
+.fine{margin:28px 0 0;font-size:14px;color:#8fb59a}
+@media(max-width:860px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.cards{grid-template-columns:minmax(0,1fr)}}
 </style>
 <footer class="band ft" id="contact">
  <div class="wrap">
-  <div><h2>The pavilion: come say hi</h2><p>Seattle, WA · open to 2027 full-time data and AI engineering roles · nmehta8@uw.edu</p></div>
-  <div class="l" id="links"><a class="pb go" href="mailto:nmehta8@uw.edu">Email me</a><button class="pb" id="cp">Copy email</button></div>
+  <h2>The pavilion: come say hi</h2>
+  <p>Open to 2027 full-time data and AI engineering roles (and anything cricket). Seattle, WA.</p>
+  <div class="cards">
+   <a class="cd" href="https://www.linkedin.com/in/neel-mehta876/"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="3" y="6" width="28" height="22" rx="4" fill="none" stroke="#e2c486" stroke-width="2.5"/><circle cx="12" cy="15" r="3.5" fill="#e2c486"/><path d="M6.5 24q5.5-7 11 0" fill="#e2c486"/><path d="M20 13h7M20 18h7M20 23h4" stroke="#e2c486" stroke-width="2.5" stroke-linecap="round"/></svg><b>LinkedIn</b><span>in/neel-mehta876</span></a>
+   <a class="cd" href="https://github.com/neeluu876"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M12 9l-8 8 8 8M22 9l8 8-8 8" fill="none" stroke="#e2c486" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 6l-4 22" stroke="#e2c486" stroke-width="2.5" stroke-linecap="round"/></svg><b>GitHub</b><span>github.com/neeluu876</span></a>
+   <div class="cd"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="3" y="7" width="28" height="20" rx="4" fill="none" stroke="#e2c486" stroke-width="2.5"/><path d="M4 9l13 10 13-10" fill="none" stroke="#e2c486" stroke-width="2.5" stroke-linejoin="round"/></svg><b><a href="mailto:nmehta8@uw.edu" style="color:inherit;text-decoration:none">Email</a></b><span>nmehta8@uw.edu</span><button class="cpy" id="cp">Copy email</button></div>
+   <a class="cd res" href="Neel_Mehta_Resume.pdf"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M8 3h13l7 7v21H8z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/><path d="M21 3v7h7M12 17h12M12 22h12M12 27h7" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg><b>Resume</b><span>Open the PDF</span></a>
+  </div>
+  <p class="fine">Built by Neel, ball by ball.</p>
  </div>
 </footer>
 
 <script>
 {
 // Paste each dashboard URL into d:'' when it's live; the button switches on by itself.
-const LINKS={linkedin:'',github:'https://github.com/neeluu876'};
 const GH='https://github.com/neeluu876/';
 const P=[
 {s:'F5',g:'job',k:'down the ground',c:'#c8102e',t:'F5',m:'Data Analyst Intern · Seattle · June 2026 – present',x:['Snowflake','SQL','Entity resolution','Salesforce'],d:'',gh:'',p:['Cut manual data-validation cycle time 85% (4+ analyst hours saved per case) with an automated entity-resolution workflow reconciling CRM records against third-party business registry data','Built a 7-view SQL data model on Snowflake across 5 enterprise datasets, enforcing 10 data-quality constraints over 700,000+ account records','Cut case-review time from 45 minutes to under 10 with a deterministic scoring system that turns 6 data signals into explainable recommendations','Audited account-level data quality for Fortune 500 accounts to sharpen go-to-market prioritization and lead-to-quote accuracy']},
@@ -254,9 +269,7 @@ function rows(){
 }
 rows();
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filt=b.dataset.f;for(const x of $('tabs').children)x.setAttribute('aria-pressed',x===b);rows();tick(900)});
-if(LINKS.github)$('links').insertAdjacentHTML('beforeend',`<a class="pb" href="${esc(LINKS.github)}">GitHub</a>`);
-if(LINKS.linkedin)$('links').insertAdjacentHTML('beforeend',`<a class="pb" href="${esc(LINKS.linkedin)}">LinkedIn</a>`);
-$('cp').onclick=()=>{navigator.clipboard.writeText('nmehta8@uw.edu').then(()=>$('cp').textContent='Copied',()=>$('cp').textContent='nmehta8@uw.edu')};
+$('cp').onclick=e=>{e.preventDefault();navigator.clipboard.writeText('nmehta8@uw.edu').then(()=>$('cp').textContent='Copied',()=>$('cp').textContent='Select it above')};
 
 // ---------- sound + haptics ----------
 let AC=null,NB=null,snd=LS('nm-snd')!=='off';
@@ -272,7 +285,7 @@ const crack=()=>{nz(1900,.9,.08,.9,.001);tone(190,.07,.2,'square',80)};
 const cheer=big=>{nz(1100,.4,big?2.8:2,big?.32:.24,.35);nz(2200,.6,big?2.4:1.7,.1,.3);for(let i=0;i<(big?16:10);i++)nz(2400+Math.random()*900,2,.035,.25,.002,.15+Math.random()*1.6);if(big)tone(523,.18,.05,'triangle',null,.1),tone(659,.18,.05,'triangle',null,.22),tone(784,.3,.05,'triangle',null,.34)};
 const groan=()=>{for(let i=0;i<3;i++)nz(3200,4,.06,.4,.001,i*.05);nz(420,.8,1.6,.28,.35,.15,'lowpass');tone(330,.7,.06,'triangle',196,.2)};
 const buzz=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
-document.addEventListener('pointerover',e=>{const t=e.target.closest('.pb,.row,.tile,nav a,nav button,.tabs button,.ctl button');if(t&&t!==e.relatedTarget?.closest?.('.pb,.row,.tile,nav a,nav button,.tabs button,.ctl button'))tick(t.classList.contains('row')?900:t.classList.contains('tile')?1100:1500)});
+document.addEventListener('pointerover',e=>{const Q='.pb,.row,.tile,.cd,nav a,nav button,.tabs button,.ctl button',t=e.target.closest(Q);if(t&&t!==e.relatedTarget?.closest?.(Q))tick(t.classList.contains('row')?900:t.classList.contains('tile')?1100:1500)});
 
 // ---------- avatar ----------
 const av=$('av'),head=$('head'),eyes=$('eyes'),bat=$('bat'),armL=$('armL'),armR=$('armR'),hL=$('hL'),hR=$('hR'),ballA=$('ball'),bub=$('bub'),mouth=$('mouth'),browL=$('browL'),browR=$('browR');
