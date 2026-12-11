@@ -79,16 +79,3 @@ Plain HTML, CSS and JavaScript, using Canvas 2D for the game, inline SVG for the
 | v4 | 2026-12-09 | Travel and food interests; Now strip; WICKET :( with flying bails and a runs/wickets scoreboard; cheering crowd; Web Audio sound plus vibration; hover motion; 3 projects added from GitHub (Cricket SQL Agent, A/B Testing, NSF Neural Forecasting) for 11 hoardings; GitHub buttons; dashboard slots |
 | v4.1 | 2026-12-09 | Fixed the focus box around the avatar and the bat swinging over the hero text; moved the speech bubble |
 | v5 | 2026-12-10 | Pavilion footer with LinkedIn, GitHub, email and resume cards; Resume and Contact links in the nav |
-
-### Open items
-
-- [ ] Deploy to GitHub Pages (`neeluu876.github.io`)
-- [ ] Add the site to LinkedIn: Featured section and Contact info → Website
-- [ ] Paste dashboard URLs into `d:''` as each dashboard ships
-- [ ] Make the travel and food lines more personal (favourite trip, go-to food)
-- [ ] Align the Business Status Agent wording between the resume and the repo README (prototype, simulated signals)
-- [ ] Decide whether the public resume PDF should include a phone number
-
-### Next 15-minute step
-
-Upload `index.html` and `Neel_Mehta_Resume.pdf` to `neeluu876.github.io`, turn on Pages, then open the live site and click every footer card.
